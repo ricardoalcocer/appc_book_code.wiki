@@ -1,4 +1,4 @@
-With the release of Appcelerator Platform 4.0, two things got broken with the Conference App.
+With the release of Appcelerator Platform 4.0, two things broke in the Conference App.
 
 1. The ViewPager module, which was developed by a community member, is no longer working because Appcelerator updated the Android AppCompat library.
 
