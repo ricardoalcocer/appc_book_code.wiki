@@ -16,7 +16,7 @@ To fix the ViewPager issue, I removed the NavidTabs module altogether, and used 
 
 With Android L (5.0), Android now uses something called "Material Design", and with this, the ActionBar is deprecated, in favor of a control named ToolBar.  The Toolbar has minor visual differences.  For example, it no longer uses an icon on the left-hand side.  Also, the "up caret", that is, the angle bracket used to go to the previous screen, is now an Arrow.  With Appcelerator 4.0, apps built for Android use this material design.  Styling however is a bit different - and actually easier.
 
-**NOTE: This also means that the steps detailed in the book about Android Styling, and using the ActionBar Style Generator are obsolete.**
+**NOTE: This also means that the steps detailed in the book about Android Styling using the ActionBar Style Generator are obsolete.  As you'll see in the refactored code, styling now is much easier.**
 
 As you'll see in the resulting app, all you need to style the "Toolbar" is this:
 
