@@ -10,7 +10,7 @@ Just to be clear, these two problems were introduced by the underlying Android S
 
 ### ViewPager
 
-To fix the ViewPager issue, I removed the NavidTabs module altogether, and used an Alloy Widget by Manuel Lehner called [PagingControl](http://bit.ly/1EBbJpf).  I'm not a fan of using Widgets to emulate UI, but in this case it is complete justified.  PagingControl uses a ScrollableView to create the pages (the same control we used in the iOS Version), plus adds the "PagerStrip" to the top.  The fact is that underneath, Appcelerator is using a ViewPager to implement the ScrollbleView, so the emulation is only of the actual page indicators.
+To fix the ViewPager issue, I removed the NavidTabs module altogether, and used an Alloy Widget by Manuel Lehner called [PagingControl](http://bit.ly/1EBbJpf).  I'm not a fan of using Widgets to emulate UI, but in this case it is completely justified.  PagingControl uses a ScrollableView to create the pages (the same control we used in the iOS Version), plus adds the "PagerStrip" to the top.  The fact is that underneath, Appcelerator is using a ViewPager to implement the ScrollbleView, so the emulation is only of the actual page indicators.
 
 ### ActionBar Style
 
